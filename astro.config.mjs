@@ -20,6 +20,7 @@ export default defineConfig({
 		starlight({
 			title: "Tanay Rambles",
 			favicon: '/favicon.ico',
+			routeMiddleware: './src/routeData.ts',
 			plugins: [starlightBlog({
 				metrics: {
 					readingTime: true,
